@@ -1,0 +1,143 @@
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h2>$CHACHA Terminal</h2>
+    <button onclick="connectWallet()">Connect</button>
+  </div>
+
+  <!-- GRID -->
+  <div class="grid">
+
+    <!-- CHART -->
+    <div class="card">
+      <iframe src="https://birdeye.so/token/YOURTOKEN?chain=solana"
+      width="100%" height="300"></iframe>
+    </div>
+
+    <!-- PORTFOLIO -->
+    <div class="card">
+      <h3>Portfolio</h3>
+      <p id="balance">0 CHACHA</p>
+      <p>$ Value: $0</p>
+    </div>
+
+    <!-- MARKET -->
+    <div class="card">
+      <h3>Market</h3>
+      <p>Liquidity: $420K</p>
+      <p>Volume: $120K</p>
+    </div>
+
+    <!-- AI -->
+    <div class="card">
+      <h3>AI CHACHA</h3>
+      <p id="ai">Analyzing...</p>
+    </div>
+
+    <!-- TRADES -->
+    <div class="card" id="trades">
+      <h3>Live Trades</h3>
+    </div>
+
+    <!-- WHALES -->
+    <div class="card" id="whales">
+      <h3>Whale Activity 🐋</h3>
+    </div>
+
+  </div>
+
+  <!-- TRADE BAR -->
+  <div class="tradebar">
+    <input type="number" id="amt" placeholder="Amount (SOL)">
+    <button onclick="buy()">BUY 🚀</button>
+  </div>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h2>$CHACHA Terminal</h2>
+    <button onclick="connectWallet()">Connect</button>
+  </div>
+
+  <!-- GRID -->
+  <div class="grid">
+
+    <!-- CHART -->
+    <div class="card">
+      <iframe src="https://birdeye.so/token/YOURTOKEN?chain=solana"
+      width="100%" height="300"></iframe>
+    </div>
+
+    <!-- PORTFOLIO -->
+    <div class="card">
+      <h3>Portfolio</h3>
+      <p id="balance">0 CHACHA</p>
+      <p>$ Value: $0</p>
+    </div>
+
+    <!-- MARKET -->
+    <div class="card">
+      <h3>Market</h3>
+      <p>Liquidity: $420K</p>
+      <p>Volume: $120K</p>
+    </div>
+
+    <!-- AI -->
+    <div class="card">
+      <h3>AI CHACHA</h3>
+      <p id="ai">Analyzing...</p>
+    </div>
+
+    <!-- TRADES -->
+    <div class="card" id="trades">
+      <h3>Live Trades</h3>
+    </div>
+
+    <!-- WHALES -->
+    <div class="card" id="whales">
+      <h3>Whale Activity 🐋</h3>
+    </div>
+
+  </div>
+
+  <!-- TRADE BAR -->
+  <div class="tradebar">
+    <input type="number" id="amt" placeholder="Amount (SOL)">
+    <button onclick="buy()">BUY 🚀</button>
+  </div>
+
+<script>
+const aiLines = [
+  "Liquidity rising...",
+  "Whale buying detected 👀",
+  "Trend: bullish (maybe)",
+  "High risk zone ⚠️",
+  "Chacha says BUY"
+];
+
+setInterval(()=>{
+  document.getElementById("ai").innerText =
+    aiLines[Math.floor(Math.random()*aiLines.length)];
+},3000);
+<script>
+const whales = document.getElementById("whales");
+
+setInterval(()=>{
+  let amt = (Math.random()*50).toFixed(1);
+
+  let div = document.createElement("div");
+  div.innerText = `🐋 Whale bought ${amt} SOL`;
+
+  whales.prepend(div);
+
+  if(whales.children.length > 6){
+    whales.removeChild(whales.lastChild);
+  }
+},5000);
+<script>
+function buy(){
+  window.open("https://jup.ag/swap/SOL-YOURTOKEN","_blank");
+}
+</script>
